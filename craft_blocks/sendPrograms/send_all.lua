@@ -1,0 +1,7 @@
+shell.run("sendPrograms/send_copper.lua")
+shell.run("sendPrograms/send_experience.lua")
+shell.run("sendPrograms/send_gold.lua")
+shell.run("sendPrograms/send_iron.lua")
+shell.run("sendPrograms/send_lapis.lua")
+shell.run("sendPrograms/send_redstone.lua")
+shell.run("sendPrograms/send_zinc.lua")
